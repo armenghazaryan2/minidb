@@ -1,0 +1,111 @@
+{
+  "rows": 1000000,
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "startup": {
+    "generate_data_s": 1.2994385259999603,
+    "load_and_index_s": 8.900950626000053
+  },
+  "memory_mb": {
+    "python_only": 15.7890625,
+    "with_database": 354.06640625,
+    "peak": 580.84765625
+  },
+  "queries": {
+    "get by parcel_id (hash)": {
+      "runs": 5000,
+      "median_ms": 0.004858500005866517,
+      "p99_ms": 0.013486999989709147
+    },
+    "customer_id = x (AVL)": {
+      "runs": 1000,
+      "median_ms": 0.09810049999714465,
+      "p99_ms": 0.531813999998576
+    },
+    "count price range (AVL, O(log n))": {
+      "runs": 1000,
+      "median_ms": 0.013200000012147939,
+      "p99_ms": 0.045461000013347075
+    },
+    "one day + status filter": {
+      "runs": 50,
+      "median_ms": 1.3385414999902423,
+      "p99_ms": 1.479736000021603
+    },
+    "top 10 by price (AVL, early stop)": {
+      "runs": 500,
+      "median_ms": 0.0272525000184487,
+      "p99_ms": 0.08594199999834018
+    },
+    "median price (AVL)": {
+      "runs": 1000,
+      "median_ms": 0.0011359999803062237,
+      "p99_ms": 0.002580999989731936
+    },
+    "origin = x, full scan": {
+      "runs": 10,
+      "median_ms": 89.52935850001609,
+      "p99_ms": 90.69294199997557
+    }
+  },
+  "without_index": {
+    "customer_id = x (scan)": {
+      "runs": 5,
+      "median_ms": 56.73710100001017,
+      "p99_ms": 74.01773600003025
+    },
+    "count price range (scan)": {
+      "runs": 5,
+      "median_ms": 44.799512999986746,
+      "p99_ms": 77.14829300005022
+    }
+  },
+  "example_day_rows": 961,
+  "analytics_s": {
+    "monthly revenue": 0.29922992399997383,
+    "top customers": 1.0233176129999606,
+    "problem routes": 0.4114137099999766
+  },
+  "graph": {
+    "hubs": 300,
+    "routes": 2396,
+    "route prices (scan) s": 0.4504222620000178,
+    "fewest stops": {
+      "runs": 199,
+      "median_ms": 0.1279049999993731,
+      "p99_ms": 0.36852800002407093
+    },
+    "cheapest route": {
+      "runs": 199,
+      "median_ms": 0.6200830000011592,
+      "p99_ms": 1.285756000015681
+    },
+    "pagerank": {
+      "runs": 5,
+      "median_ms": 25.064326000006076,
+      "p99_ms": 26.86735000003182
+    }
+  },
+  "changes": {
+    "insert": {
+      "runs": 5000,
+      "median_ms": 0.09837850001304105,
+      "p99_ms": 0.18039299999372815
+    },
+    "update price": {
+      "runs": 5000,
+      "median_ms": 0.03866550002840086,
+      "p99_ms": 0.0702659999660682
+    },
+    "delete": {
+      "runs": 5000,
+      "median_ms": 0.09495850000007522,
+      "p99_ms": 0.15701300003456709
+    }
+  },
+  "consistency": {
+    "check_s": 5.291287435000015,
+    "problems": 0,
+    "rows_after": 1000000
+  }
+}

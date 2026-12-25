@@ -1,0 +1,46 @@
+100,000 parcels loaded
+
+== Exact search
+   parcel_id=42  origin=HUB-138  destination=HUB-203  customer_id=4501  weight_kg=1.8000  price_amd=1670  ship_date=2026-02-08  status=delivered
+
+== Range + filter + sort
+   parcel_id=29677  origin=HUB-057  destination=HUB-066  customer_id=587  weight_kg=8.4100  price_amd=3960  ship_date=2025-06-15  status=lost
+   parcel_id=92403  origin=HUB-100  destination=HUB-241  customer_id=166  weight_kg=1.7600  price_amd=3910  ship_date=2025-06-10  status=lost
+   parcel_id=83947  origin=HUB-057  destination=HUB-066  customer_id=4919  weight_kg=5.9800  price_amd=3100  ship_date=2025-06-02  status=lost
+
+== How the planner reads it
+   plan=index range  attribute=ship_date  rows_considered=3050
+
+== Median and 99th percentile price
+   1710
+   6550
+
+== Revenue per month (last 3)
+   month=2026-07  parcels=2832  revenue_amd=5871000
+   month=2026-08  parcels=2846  revenue_amd=5980890
+   month=2026-09  parcels=2478  revenue_amd=5201610
+
+== Best customers
+   customer_id=0  parcels=1435  spent_amd=3009980
+   customer_id=1  parcels=539  spent_amd=1190840
+   customer_id=2  parcels=436  spent_amd=947650
+
+== Average price by status
+   created=2108.3120  in_transit=2086.4803  delivered=2078.8673  returned=2099.2329  lost=2085.9623
+
+== Most important hubs (PageRank)
+   hub=HUB-253  pagerank=0.0109
+   hub=HUB-188  pagerank=0.0091
+   hub=HUB-072  pagerank=0.0088
+
+== Path with the fewest stops
+   HUB-000 > HUB-098 > HUB-087 > HUB-202 > HUB-231 > HUB-123
+
+== Cheapest chain of routes
+   price_amd=11244  path=['HUB-000', 'HUB-274', 'HUB-269', 'HUB-202', 'HUB-231', 'HUB-123']
+
+== After an update
+   parcel_id=42  origin=HUB-138  destination=HUB-203  customer_id=4501  weight_kg=1.8000  price_amd=9990  ship_date=2026-02-08  status=returned
+
+== Consistency problems
+   none
